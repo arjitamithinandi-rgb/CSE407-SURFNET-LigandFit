@@ -1,0 +1,15 @@
+name: surfnet_project
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - openpyxl
+  - requests
+  - biopython
+  - pip
+  - pip:
+      - py3Dmol

@@ -1,0 +1,17 @@
+Case,Role,PDB_ID,Ligand,Target_Protein
+1,Calibration,1MBN,HEM,Sperm Whale Myoglobin
+2,Positive Control,1STP,BTN,Streptavidin
+3,Negative Control,2CUT,HEM,Cutinase
+4,Proposed Dataset,1A6M,HEM,Oxy-Myoglobin (1.0 A)
+5,Proposed Dataset,1SDH,HEM,Clam Hemoglobin (Chain A)
+6,Proposed Dataset,1HHO,HEM,Human Hemoglobin Alpha
+7,Proposed Dataset,1ROB,C2P,Ribonuclease A
+8,Proposed Dataset,1SNC,THP,Staphylococcal Nuclease
+9,Proposed Dataset,3CLA,CLM,Chloramphenicol Acetyltransferase
+10,Proposed Dataset,1HYT,BZS,Thermolysin
+11,Proposed Dataset,1CA2,AZM,Human Carbonic Anhydrase II
+12,Proposed Dataset,1FKF,FK5,FKBP12 Immunophilin
+13,Proposed Dataset,1ELA,G39,Porcine Pancreatic Elastase
+14,Proposed Dataset,1MBN,SO4,Sperm Whale Myoglobin (Sulfate)
+15,Proposed Dataset,1IPD,SO4,3-Isopropylmalate Dehydrogenase
+16,Proposed Dataset,2DHC,DCE,Haloalkane Dehalogenase

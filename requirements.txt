@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+matplotlib
+openpyxl
+requests
+biopython
+py3Dmol
